@@ -1,0 +1,317 @@
+# ============================================================
+# KV260 Holographic Assistant
+# Vivado + Vitis Unified IDE + Embedded Linux
+# ============================================================
+
+
+# ============================================================
+# VIVADO
+# ============================================================
+
+# Generated project directories
+/fpga/**/*.cache/
+/fpga/**/*.gen/
+/fpga/**/*.runs/
+/fpga/**/*.sim/
+/fpga/**/*.hw/
+/fpga/**/*.ip_user_files/
+/fpga/**/*.tmp/
+/fpga/**/*.sdk/
+
+# Temporary tool directories
+/fpga/**/.Xil/
+/fpga/**/xsim.dir/
+/fpga/**/.hdi/
+
+# Logs, journals and backup files
+/fpga/**/*.log
+/fpga/**/*.jou
+/fpga/**/*.str
+/fpga/**/*.backup.jou
+/fpga/**/*.backup.log
+/fpga/**/*.xpr.lock
+
+# Generated FPGA outputs
+/fpga/**/*.bit
+/fpga/**/*.ltx
+/fpga/**/*.dcp
+/fpga/**/*.pdi
+/fpga/**/*.rpt
+/fpga/**/*.rpx
+
+# Generated simulation outputs
+/fpga/**/*.wdb
+/fpga/**/*.vcd
+/fpga/**/*.vpd
+/fpga/**/*.wlf
+/fpga/**/*.pb
+
+# Preserve:
+#   *.xpr         Vivado project
+#   *.srcs/       Project sources
+#   *.vhd         VHDL
+#   *.v / *.sv    Verilog / SystemVerilog
+#   *.xdc         Constraints
+#   *.bd          Block designs
+#   *.xci         IP configurations
+#   *.xcix        IP containers
+#   *.tcl         Automation scripts
+#   *.coe         Memory initialization
+#   *.mem         Memory initialization
+#   *.xsa         Hardware specifications
+
+
+# ============================================================
+# VITIS UNIFIED IDE
+# ============================================================
+
+# Workspace metadata
+/software/vitis/.metadata/
+/software/vitis/.wsdata/
+/software/vitis/.Xil/
+/software/vitis/.cache/
+
+# IDE-generated component directories
+/software/vitis/**/_ide/
+
+# Preserve workspace version information
+!/software/vitis/_ide/
+/software/vitis/_ide/*
+!/software/vitis/_ide/version.ini
+
+# Generated platform resources
+/software/vitis/*/export/
+/software/vitis/*/resources/
+/software/vitis/*/hw/sdt/
+
+# Generated build directories
+/software/vitis/**/build/
+/software/vitis/**/Debug/
+/software/vitis/**/Release/
+/software/vitis/**/.build/
+/software/vitis/**/logs/
+
+# Compiled binaries and libraries
+/software/vitis/**/*.elf
+/software/vitis/**/*.o
+/software/vitis/**/*.obj
+/software/vitis/**/*.a
+/software/vitis/**/*.so
+/software/vitis/**/*.map
+/software/vitis/**/*.d
+/software/vitis/**/*.su
+
+# Vitis temporary files
+/software/vitis/**/*.log
+/software/vitis/**/*.jou
+/software/vitis/**/*.lock
+
+# Preserve:
+#   vitis-comp.json
+#   vitis-sys.json
+#   hw/hw.xsa
+#   BSP source and configuration
+#   FSBL source and configuration
+#   CMakeLists.txt
+#   UserConfig.cmake
+#   Linker scripts
+#   Application source files
+#   Component .gitignore files
+
+
+# ============================================================
+# C / C++ / EMBEDDED LINUX
+# ============================================================
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# Compiled objects
+*.o
+*.obj
+*.lo
+*.slo
+*.d
+
+# Compiled libraries
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+
+# Executables and debug symbols
+*.elf
+*.exe
+*.out
+*.pdb
+*.dSYM/
+
+# Code coverage
+*.gcno
+*.gcda
+*.gcov
+coverage/
+
+# Profiling
+gmon.out
+*.profraw
+*.profdata
+
+
+# ============================================================
+# CMAKE / NINJA
+# ============================================================
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Preserve:
+#   CMakeLists.txt
+#   CMakePresets.json
+#   UserConfig.cmake
+#   Custom toolchain files
+
+
+# ============================================================
+# PYTHON / AI
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+ENV/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.tox/
+.nox/
+
+*.egg-info/
+.eggs/
+dist/
+wheelhouse/
+
+.coverage
+.coverage.*
+htmlcov/
+
+# Downloaded AI models
+/ai/models/**/*.onnx
+/ai/models/**/*.safetensors
+/ai/models/**/*.gguf
+/ai/models/**/*.pt
+/ai/models/**/*.pth
+/ai/models/**/*.tflite
+
+# Local AI runtime data
+/ai/cache/
+/ai/logs/
+/ai/sessions/
+
+
+# ============================================================
+# JAVASCRIPT / WEB TOOLS
+# ============================================================
+
+node_modules/
+.next/
+.nuxt/
+.parcel-cache/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# ============================================================
+# SECRETS / LOCAL CONFIGURATION
+# ============================================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+secrets/
+credentials.json
+
+
+# ============================================================
+# IDE / EDITOR
+# ============================================================
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+
+# ============================================================
+# OPERATING SYSTEM
+# ============================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+
+# ============================================================
+# GENERAL LOGS / TEMPORARY FILES
+# ============================================================
+
+*.log
+*.pid
+*.stackdump
+
+/tmp/
+/temp/
+/logs/
+
+
+# ============================================================
+# IMPORTANT SOURCE CONTROL EXCEPTIONS
+# ============================================================
+
+# Hardware specifications required by Vitis
+!/fpga/kv260_system.xsa
+!/software/vitis/*/hw/hw.xsa
+
+# Preserve empty directory placeholders
+!.gitkeep
